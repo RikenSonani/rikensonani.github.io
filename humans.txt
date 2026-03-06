@@ -1,0 +1,13 @@
+/* TEAM */
+Developer: Riken Sonani
+Title: Senior Unity Game Developer & AR/VR Expert
+Location: India
+Website: https://rikensonani.github.io
+GitHub: https://github.com/rikenfree
+
+/* SITE */
+Last update: 2026-02-28
+Language: English
+Standards: HTML5, CSS3, JavaScript
+Components: Font Awesome, Google Fonts (Inter, Poppins)
+Software: Visual Studio Code

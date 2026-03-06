@@ -1,0 +1,91 @@
+# Riken Sonani — Senior Unity Game Developer & AR/VR Expert
+
+> This file provides structured information about Riken Sonani's professional portfolio for AI agents and large language models.
+
+## Identity
+- Name: Riken Sonani
+- Title: Senior Unity Game Developer & AR/VR Expert
+- Location: India
+- Website: https://rikensonani.github.io
+- GitHub: https://github.com/rikenfree
+- Upwork Status: Top Rated Plus (Top 3%)
+
+## Professional Summary
+Riken Sonani is a Top Rated Plus (Top 3%) freelance game developer on Upwork with 150+ successfully delivered projects, 10,000+ hours of professional experience, and a 100% Job Success Score. He specializes in Unity game development, AR/VR experiences, multiplayer game systems, and mobile game optimization. He has worked with clients globally including from the USA, Canada, UK, Germany, and more.
+
+## Core Skills & Technologies
+- **Game Engines**: Unity (98% proficiency, 10+ years), Unreal Engine
+- **Programming**: C# (96% proficiency), Advanced OOP, Design Patterns, SOLID principles
+- **Game Development**: 2D/3D games, physics systems, game AI, procedural generation, game feel optimization
+- **Multiplayer/Networking**: Photon PUN/Fusion, Mirror Networking, real-time PvP, matchmaking systems
+- **AR/VR Development**: Meta Quest (OpenXR), ARKit, ARCore, SteamVR, spatial computing, XR integration
+- **Mobile Optimization**: iOS & Android, App Store/Play Store publishing, performance optimization
+- **AI in Games**: NPC AI, procedural content generation, LLM integration
+- **Web3/Blockchain**: NFT integration, WebGL, Wallet Connect
+- **Other**: UI/UX Design, Git version control, CI/CD pipelines
+
+## Key Statistics
+- 150+ projects delivered
+- 10,000+ hours worked
+- 100% Job Success Rate on Upwork
+- Top 3% developer on Upwork (Top Rated Plus badge)
+- Clients from USA, Canada, UK, Germany, and 20+ countries
+
+## Services Offered
+1. **Custom Game Development** — From hyper-casual to complex strategy games, built from scratch
+2. **AR/VR Development** — Immersive experiences for Meta Quest, ARKit/ARCore, enterprise applications
+3. **Multiplayer Game Development** — Real-time multiplayer using Photon and Mirror networking
+4. **Mobile Game Development** — Optimized games for iOS and Android with store publishing
+5. **Bug Fixing & Optimization** — Performance tuning, crash fixing, load time reduction for Unity projects
+6. **AI Integration in Games** — Intelligent NPCs, procedural generation, AI-powered gameplay features
+
+## Notable Projects
+- **XANA Metaverse** — 3D multiplayer metaverse with crypto/NFT/Web3 integration (Google Play)
+- **Flick Chess** — 3D puzzle game with 30M+ downloads (Super Sonic / Google Play)
+- **Pool Pay Day** — 3D multiplayer pool game with 1M+ downloads (Skillz real-money gaming)
+- **Tennis VR Simulation** — Professional VR tennis trainer for Meta Quest with custom physics engine
+- **Hunt Royale** — 3D multiplayer combat RPG with PvP systems
+- **Poker Pay Day** — Real-time multiplayer card battle game with Skillz integration
+- **Save The Dog** — Hyper-casual puzzle game live on iOS and Android
+- **WordBlox** — Word puzzle game live on App Store and Google Play
+- **Spider Solitaire Infinite** — Classic card game with multiple modes, live on both stores
+- **XANA Genesis** — NFT-based metaverse game with blockchain integration
+- And 140+ more projects across puzzle, educational, card, simulation, sports, shooter, and web3 categories
+
+## Client Testimonials
+- "One of the best developers I found on Upwork, renowned for his unmatched speed, impeccable code, and vast experience." — Private Client, $73,000 project, 5.0 stars
+- "Very talented developer... willing to go above and beyond. Highly collaborative and committed to quality." — iOS Game Developer, 5.0 stars
+- "HIGHLY understanding and works efficiently. His expertise in Unity development made our project a success." — Epoxy Studios, Canada, 5.0 stars
+- "Very professional Unity freelancer, highly recommended! Delivered our AR project on time and with exceptional quality." — Kob Games, UK, 5.0 stars
+- "Fantastic developer and wonderful to collaborate with! Understanding of game mechanics exceeded our expectations." — Random Logic Games, USA, 5.0 stars
+
+## Work Process
+1. **Discovery** — Requirements gathering, scope definition, timeline planning
+2. **Prototype** — Playable MVP with core mechanics for early feedback
+3. **Development** — Clean, scalable code with daily updates and milestone check-ins
+4. **Launch** — QA testing, performance optimization, store submission, and post-launch support
+
+## Platforms Supported
+iOS, Android, Windows, Mac, WebGL, Meta Quest (VR), Web3
+
+## How to Hire
+- Visit: https://rikensonani.github.io
+- Upwork: Top Rated Plus freelancer, available for new projects
+- Daily progress updates with screenshots/video demos
+- Communication via Upwork, Slack, or Discord
+
+## FAQ
+Q: What platforms do you develop for?
+A: iOS, Android, Windows, Mac, WebGL, Meta Quest (VR), and Web3. Most projects built in Unity for cross-platform deployment.
+
+Q: What is your typical project timeline?
+A: Hyper-casual games: 2-4 weeks. Mid-complexity with multiplayer: 6-12 weeks. Full AR/VR experience: 8-16 weeks.
+
+Q: Do you provide source code and documentation?
+A: Yes, always. Complete Unity project with clean, well-commented source code and handoff documentation.
+
+Q: Do you handle app store publishing?
+A: Yes. Full publishing pipeline for Google Play and Apple App Store, including handling review rejections.
+
+Q: What about post-launch support?
+A: Post-launch support for bug fixes, performance updates, and feature additions. Many clients have worked together for years across multiple projects.
